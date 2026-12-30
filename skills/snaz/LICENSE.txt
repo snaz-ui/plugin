@@ -1,0 +1,111 @@
+Snaz Free Licence
+Version 1.0, 30 December 2026
+Copyright (c) 2026 Snaz (snaz.dev, hello@snaz.dev)
+
+In short: build anything with Snaz, sell what you build, and pay nothing.
+Do not pass on the kit itself.
+
+This is not an open source licence. The short lines above only sum it up.
+What counts is the text below.
+
+
+1. What it covers
+
+The free part of Snaz: the free parts and looks for web and phone, the command,
+the guide, the plugin, and the texts and drawings that come with them. Below,
+"Snaz" means all of that, also after you changed it. "We" are the makers of
+Snaz. "You" are the person who uses it, or the company you use it for.
+
+Pro parts, Pro looks and finished screens are not covered. They have their own
+licence, which you can read before you buy.
+
+
+2. You may
+
+- Use Snaz in as many projects as you like: your own, for clients, for money or
+  for free.
+- Copy it into those projects and change it in any way.
+- Publish and sell what you build with it, to any number of people.
+- Give a client or a colleague the whole code of their project, with Snaz in it.
+  They may run it, change it and build on it under this licence.
+- Let an AI tool read, change and write with Snaz while it works on your
+  project, and use Snaz inside an app builder to make your own app.
+- Keep the code of your project in a public place, under any licence you want.
+  Snaz inside it stays under this licence, and this text stays with it.
+- Show short pieces of Snaz in a lesson, an article, a question or a bug report.
+- Take Snaz apart to look for weak spots, and tell us what you find.
+
+What Snaz writes for your project alone is yours, without any rule from us: a
+plan, a brief, a DESIGN.md, a theme, settings, the start of a new project.
+A part that it copies into your project is still Snaz.
+
+
+3. You may not
+
+- Sell, rent, give away or publish Snaz on its own, or a collection of its
+  parts, also under another name or after changes.
+- Put Snaz into something that other people build their own products with, such
+  as a UI kit, a component library, a template, a theme, an app builder or a
+  website builder. If that is what you want to make, write to us first.
+- Use Snaz to make something that takes its place.
+- Use Snaz to train an AI model, or put it into a collection made for training.
+- Remove this text from copies of Snaz, or say that you made Snaz.
+
+A simple test: people come to your product for what it does, and Snaz is a piece
+of it. That is allowed. People come to get parts, designs or templates to build
+with. That is not, unless we agreed to it in writing.
+
+Unchanged copies that a package registry, a plugin directory, a mirror, a cache
+or a backup makes by itself are fine.
+
+
+4. Work of others
+
+Fonts, icons and packages made by other people come with Snaz or are installed
+next to it. They keep the licences of their makers. Nothing here takes away what
+those licences allow. The list is in LICENSES.txt where files of others are
+included, and in each package that is installed.
+
+
+5. Name and logo
+
+This licence does not cover the name Snaz and its logo. You may say that you
+made something with Snaz. Do not make it look as if we made, checked or
+recommend your product.
+
+
+6. How long it lasts
+
+It costs nothing and has no end date. We cannot take it back or change it for a
+version of Snaz that you already have. A later version of Snaz may come with
+another licence, which then counts for that version.
+
+If you break a rule, we ask you to put it right. If you do so within 14 days,
+nothing changes. If you do not, your permission ends, and you have to take Snaz
+out of what you publish from then on. People who already have your finished
+product may keep using it, and clients who keep to the rules keep their
+permission.
+
+
+7. What we do not promise
+
+Snaz comes as it is. We do not promise that it is free of faults or right for
+your purpose. Parts for health, money, law or safety show information. They do
+not check it and give no advice. You make sure that your product works, is safe
+and follows the law.
+
+As far as the law allows, we are not liable for damage that comes from using
+Snaz or from not being able to use it. This does not limit liability that the
+law does not let us limit, or rights that the law gives you as a consumer.
+
+
+8. Saying yes
+
+By installing, copying or using Snaz you agree to this licence. It is both a
+permission under copyright and an agreement between you and us, so its rules
+also hold for a piece of Snaz that copyright does not protect where you live.
+If you do not agree, do not use Snaz.
+
+If one of these rules turns out not to be valid, the others stay.
+
+Questions, or a wish that is not in here? Write to hello@snaz.dev.

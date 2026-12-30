@@ -1,0 +1,14 @@
+{
+  "name": "snaz",
+  "description": "Good looking apps and websites, each one unlike the next. 467 parts for web and phone, twelve looks.",
+  "owner": {
+    "name": "Snaz"
+  },
+  "plugins": [
+    {
+      "name": "snaz",
+      "source": "./",
+      "description": "Good looking apps and websites, each one unlike the next. 467 parts for web and phone, twelve looks."
+    }
+  ]
+}

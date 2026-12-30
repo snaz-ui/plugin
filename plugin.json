@@ -1,0 +1,8 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "snaz",
+  "version": "0.1.0",
+  "description": "Good looking apps and websites, each one unlike the next. 467 parts for web and phone, twelve looks.",
+  "license": "SEE LICENSE IN LICENSE",
+  "homepage": "https://github.com/snaz-ui/plugin"
+}
