@@ -1,6 +1,6 @@
 # All parts
 
-467 parts. **Pro** ones need a licence. Options and examples for a group are in the file next to its name.
+468 parts. **Pro** ones need a licence. Options and examples for a group are in the file next to its name.
 
 ## Layout ([options](parts-layout.md))
 
@@ -97,7 +97,8 @@
 - `radio-group`: Picks exactly one from a short list you can see. Imports: RadioGroup, RadioGroupItem
 - `reset-form`: Asks for the email, then for one new password. Or makes one in syllables you can read out. Imports: ResetForm
 - `search-field`: Finds things as you type. Imports: SearchField
-- `sign-in-form`: Passkey, link or password. It remembers which way you came in, so you never have to. Imports: OpenInbox, SignInForm
+- `sign-in-button`: Continue with Google, continue with Apple: made the way both companies ask for, in light and dark. Imports: SignInButton, GoogleMark, AppleMark
+- `sign-in-form`: Google, Apple, a passkey, a link or a password. It remembers which way you came in, so you never have to. Imports: OpenInbox, SignInForm
 - `sign-up-form`: Write your name on the tag, add an email, and you are in. The password is optional. Imports: SignUpForm
 - `switch`: Turns one setting on or off, right away. Imports: Switch
 - `tag-input`: Collects a list of short things: emails, topics, skills. Imports: TagInput
@@ -267,7 +268,7 @@
 
 ## Sections ([options](parts-sections.md))
 
-- `auth-form`: Sign in, sign up, a link by email and a code, in one form that remembers your email. Imports: AuthForm, AuthPage
+- `auth-form`: Sign in, sign up, a link by email and a code, in one form that remembers your email. Imports: AuthForm, AuthPage, AuthStage
 - `call-to-action`: The last thing on a page: one question, one answer. Imports: CallToAction
 - `changelog`: What changed and when, in words for the people who use it. Imports: Changelog
 - `cookie-consent`: Yes and no at the same size, one tap each. Imports: CookieConsent

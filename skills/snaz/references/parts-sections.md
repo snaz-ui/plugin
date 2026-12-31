@@ -14,10 +14,10 @@ Avoid: Asking for the password twice. Saying whether an email has an account, if
 - `onViewChange?`: `(v: AuthView) => void`
 - `name`: `string`
 - `brand?`: `React.ReactNode`
-- `providers?`: `AuthProvider[]`, default `[]`. Other ways in. They sit above the email, because one tap beats typing.
+- `providers?`: `(AuthProvider \| 'google' \| 'apple')[]`, default `[]`. Other ways in. They sit above the email, because one tap beats typing. `google` and `apple` get their real buttons, with their sign and their words.
 - `onProvider?`: `(id: string) => AuthResult`
 - `onPasskey?`: `() => AuthResult`
-- `onSignIn?`: `(v: { email: string; password: string }) => AuthResult`
+- `onSignIn?`: `(v: { email: string; password: string }) => AuthResult`. Leave it out while `onLink` is there, and nobody is asked for a password.
 - `onSignUp?`: `(v: { email: string; password: string; name: string }) => AuthResult`
 - `onLink?`: `(email: string) => AuthResult`
 - `onForgot?`: `(email: string) => AuthResult`
@@ -33,11 +33,17 @@ Avoid: Asking for the password twice. Saying whether an email has an account, if
 - `media?`: `React.ReactNode`
 - `caption?`: `React.ReactNode`
 
+**AuthStage** The front of the house: your drawing on a wall in your colour, with small signs that say what is inside. For the free side of a sign-in page.
+- `picture?`: `React.ReactNode`. The thing your product is about: a drawing, an image. It fills the space it gets.
+- `inside?`: `{ label: string; icon?: React.ReactNode }[]`, default `[]`. What waits inside, in one word each. Three are enough: your places, not promises.
+- `pattern?`: `(typeof AUTH_STAGES)[number]`, default `'rays'`. What the wall behind it looks like.
+
 ```tsx
+const wait = (ms = 800) => new Promise<void>(r => setTimeout(r, ms));
 const acts = { onSignIn: async () => { await wait(); return 'That password does not fit. Three more tries.'; }, onSignUp: () => wait(), onLink: () => wait(), onForgot: () => wait(), onPasskey: async () => { await wait(); return 'No passkey on this device yet. You can add one after you sign in.'; }, onCode: async (c: string) => { await wait(700); if (c !== '481516') return 'That code is not right. The newest email has the one that works.'; } };
 const terms = <>By making an account you agree to our <Link href="#terms">terms</Link>. We never sell your address.</>;
 export function Page() {
-  return <div style={{ borderRadius: 'var(--sz-r-card)', overflow: 'clip', border: '1px solid var(--sz-line)' }}><AuthPage media={<img src="./photos/room.jpg" alt="" />} caption="Your bookings, your keys, and the number of whoever lives downstairs."><AuthForm name="Upstairs" brand="Upstairs" level={2} providers={[{ id: 'google', label: 'Google' }, { id: 'apple', label: 'Apple' }]} terms={terms} {...acts} /></AuthPage></div>;
+  return <div style={{ borderRadius: 'var(--sz-r-card)', overflow: 'clip', border: '1px solid var(--sz-line)' }}><AuthPage media={<img src="./photos/room.jpg" alt="" />} caption="Your bookings, your keys, and the number of whoever lives downstairs."><AuthForm name="Upstairs" brand="Upstairs" level={2} providers={['google', 'apple']} onProvider={async () => { await wait(); return 'This is only a demo, so nobody was signed in.'; }} terms={terms} {...acts} /></AuthPage></div>;
 }
 ```
 

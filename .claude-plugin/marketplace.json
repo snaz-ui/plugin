@@ -1,6 +1,6 @@
 {
   "name": "snaz",
-  "description": "Good looking apps and websites, each one unlike the next. 467 parts for web and phone, twelve looks.",
+  "description": "Build web and mobile apps with Snaz: 468 React components, 12 themes and app layouts for AI coding tools.",
   "owner": {
     "name": "Snaz"
   },
@@ -8,7 +8,7 @@
     {
       "name": "snaz",
       "source": "./",
-      "description": "Good looking apps and websites, each one unlike the next. 467 parts for web and phone, twelve looks."
+      "description": "Build web and mobile apps with Snaz: 468 React components, 12 themes and app layouts for AI coding tools."
     }
   ]
 }

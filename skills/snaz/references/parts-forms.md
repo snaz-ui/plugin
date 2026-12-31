@@ -795,9 +795,32 @@ export function FindSomeone() {
 }
 ```
 
+## Sign-in button (`sign-in-button`)
+
+Continue with Google, continue with Apple: made the way both companies ask for, in light and dark. Google and Apple keep their sign, their colours and their words. The corners and the press are yours.. On a phone: As wide as the page and at least 44 points high.
+
+Do: Google and Apple under each other, equally large. An app for phones that offers Google has to offer Apple as well. Return to the page they came from. Show people something before you ask them in.
+Avoid: Other words than these. Both companies refuse apps for that. A sign in your own colour.
+
+**SignInButton** "Continue with Google" and "Continue with Apple", the way both companies ask for them: their sign, their colours, their words. The corners and the way it gives in when you press belong to your look.
+- `with`: `'google' \| 'apple'`. Whose account opens the door.
+- `says?`: `keyof typeof SIGN_IN_SAYS`, default `'continue'`. Use the same one on every button of a page.
+- `children?`: `string`. The same sentence in another language. Anything else is not allowed by either company.
+- `loading?`: `boolean`. Shows a spinner in place, keeps the width, and blocks a second press.
+- `block?`: `boolean`, default `true`. Full width. The usual choice for the main action on a phone.
+- `feedback?`: `'tick' \| 'light' \| 'medium' \| 'heavy' \| 'success' \| 'warning' \| 'error' \| false`. The tap you feel on a phone. `false` turns it off.
+
+```tsx
+function Pair({ says }: { says?: 'continue' | 'sign-in' | 'sign-up' }) {
+  const [on, set] = React.useState<string>(), go = (who: string) => async () => { set(who); await wait(); set(undefined); };
+  return <div style={{ display: 'grid', gap: 10 }}><SignInButton with="google" says={says} loading={on === 'google'} onClick={go('google')} /><SignInButton with="apple" says={says} loading={on === 'apple'} onClick={go('apple')} /></div>;
+}
+export function Both() { return <Card pad="lg" style={{ width: '100%', maxWidth: 380, marginInline: 'auto' }}><Heading level={3} size="xl">Keep your place in the line</Heading><Text ink={2} style={{ marginBlock: '6px 18px' }}>One tap, and it is still yours tomorrow.</Text><Pair /></Card>; }
+```
+
 ## Sign-in form (`sign-in-form`)
 
-Passkey, link or password. It remembers which way you came in, so you never have to. The door you used last stands open. On a phone: Each door is a full row. A passkey takes one press and no keyboard.
+Google, Apple, a passkey, a link or a password. It remembers which way you came in, so you never have to. The door you used last stands open. On a phone: Each door is a full row. A passkey takes one press and no keyboard.
 
 Do: Inside a sign-in `Moment`, or on any page of your own. Leave out a way in and its door is not there. Return a sentence when it did not work, and it appears beside the right field.
 Avoid: Saying whether an address has an account. Say the email and password do not match.
@@ -808,6 +831,8 @@ Avoid: Saying whether an address has an account. Say the email and password do n
 - `block?`: `boolean`
 
 **SignInForm** Every way in is a door, and the one you used last stands open.
+- `onGoogle?`: `() => Answer`. One tap, above the doors. An app for phones that offers Google has to offer Apple as well.
+- `onApple?`: `() => Answer`
 - `onPasskey?`: `() => Answer`. Leave a way out and its door is not there.
 - `onLink?`: `(email: string) => Answer`
 - `onPassword?`: `(v: { email: string; password: string }) => Answer`
@@ -821,7 +846,7 @@ Avoid: Saying whether an address has an account. Say the email and password do n
 
 ```tsx
 const wait = (ms: number) => new Promise<void>(r => setTimeout(r, ms));
-export function InAPage() { return <Moment kind="sign-in" world={shop} name="Orrin" layout="split" page={false}><SignInForm name="orrin" onPasskey={() => wait(900)} onLink={() => wait(800)} onPassword={async v => { await wait(800); if (v.password === 'wrong') return 'The email and the password do not match.'; }} onForgot={() => {}} after="New here? Your first order makes an account." /></Moment>; }
+export function GoogleAndApple() { return <SignInForm name="demo-four" way="link" onGoogle={() => wait(1200)} onApple={async () => { await wait(900); return 'This is a demo, so Apple did not open.'; }} onLink={() => wait(700)} onPassword={() => wait(700)} />; }
 ```
 
 ## Sign-up form (`sign-up-form`)
