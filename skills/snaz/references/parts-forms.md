@@ -226,6 +226,7 @@ Avoid: Amounts that are not money. Use a number field. Making people type the de
 - `style?`: `React.CSSProperties`
 - `start?`: `React.ReactNode`
 - `end?`: `React.ReactNode`
+- `outline?`: `'plain' \| 'line' \| 'marks' \| 'edge' \| 'pill' \| 'leaf' \| 'frame'`
 - `size?`: `'sm' \| 'md' \| 'lg'`
 
 ```tsx
@@ -304,6 +305,7 @@ Avoid: A disabled button with no reason. Let people press it and tell them what 
 - `shape?`: `'default' \| 'pill' \| 'circle'`
 - `iconStart?`: `React.ReactNode`
 - `iconEnd?`: `React.ReactNode`
+- `outline?`: `'plain' \| 'leaf' \| 'key' \| 'hang' \| 'line' \| 'ring' \| 'tab'`. Its outline: a `leaf`, a `key` with a front edge, `hang`ing from the line above, a word on a `line`, a double `ring`, or a `tab`. Left out, it is what the app says with `forms`.
 - `feedback?`: `'tick' \| 'light' \| 'medium' \| 'heavy' \| 'success' \| 'warning' \| 'error' \| false`. The tap you feel on a phone. `false` turns it off.
 - `saved?`: `string`, default `'Saved'`
 - `left?`: `(count: number) => string`, default `n => `${n} left to fix``
@@ -386,6 +388,7 @@ Avoid: Using the placeholder as the label. More than a few words of help inside 
 - `start?`: `React.ReactNode`
 - `end?`: `React.ReactNode`
 - `clearable?`: `boolean`
+- `outline?`: `'plain' \| 'line' \| 'marks' \| 'edge' \| 'pill' \| 'leaf' \| 'frame'`
 
 ```tsx
 export function Overview() {
@@ -466,6 +469,7 @@ Avoid: Phone numbers and card numbers: `PhoneField` and `CardField` know more ab
 - `style?`: `React.CSSProperties`
 - `start?`: `React.ReactNode`
 - `end?`: `React.ReactNode`
+- `outline?`: `'plain' \| 'line' \| 'marks' \| 'edge' \| 'pill' \| 'leaf' \| 'frame'`
 - `size?`: `'sm' \| 'md' \| 'lg'`, default `'md'`
 
 ```tsx
@@ -664,6 +668,7 @@ Avoid: Flags. They stand for countries, not for languages or people, and many sc
 - `className?`: `string`
 - `style?`: `React.CSSProperties`
 - `end?`: `React.ReactNode`
+- `outline?`: `'plain' \| 'line' \| 'marks' \| 'edge' \| 'pill' \| 'leaf' \| 'frame'`
 - `size?`: `'sm' \| 'md' \| 'lg'`, default `'md'`
 
 ```tsx
@@ -779,6 +784,7 @@ Avoid: A Search button beside it. Emptying the page while results load.
 - `loading?`: `boolean`. The magnifier becomes a spinner while you look.
 - `count?`: `number`. How many results there are. Shown quietly and read aloud.
 - `cancel?`: `boolean`. A Cancel button beside the field while searching. On by default on phones.
+- `outline?`: `'plain' \| 'line' \| 'marks' \| 'edge' \| 'pill' \| 'leaf' \| 'frame'`
 - `size?`: `'sm' \| 'md' \| 'lg'`
 
 ```tsx
@@ -806,6 +812,7 @@ Avoid: Other words than these. Both companies refuse apps for that. A sign in yo
 - `with`: `'google' \| 'apple'`. Whose account opens the door.
 - `says?`: `keyof typeof SIGN_IN_SAYS`, default `'continue'`. Use the same one on every button of a page.
 - `children?`: `string`. The same sentence in another language. Anything else is not allowed by either company.
+- `outline?`: `'plain' \| 'leaf' \| 'key' \| 'hang' \| 'line' \| 'ring' \| 'tab'`. Its outline: a `leaf`, a `key` with a front edge, `hang`ing from the line above, a word on a `line`, a double `ring`, or a `tab`. Left out, it is what the app says with `forms`.
 - `loading?`: `boolean`. Shows a spinner in place, keeps the width, and blocks a second press.
 - `block?`: `boolean`, default `true`. Full width. The usual choice for the main action on a phone.
 - `feedback?`: `'tick' \| 'light' \| 'medium' \| 'heavy' \| 'success' \| 'warning' \| 'error' \| false`. The tap you feel on a phone. `false` turns it off.
@@ -950,6 +957,7 @@ Avoid: One-line answers. Use an input. A counter that is always on when nobody g
 - `counter?`: `'near' \| 'always' \| false`, default `'near'`. `near` shows the count in the last fifth, when it matters.
 - `footer?`: `React.ReactNode`. Buttons or text on the bottom edge, inside the field.
 - `words?`: `Partial<typeof WORDS>`. The words beside the count, for another language. `fix` is what the browser says when the form cannot be sent.
+- `outline?`: `InputProps['outline']`. Its outline, as on `Input`.
 
 ```tsx
 export function ReviewBox() {

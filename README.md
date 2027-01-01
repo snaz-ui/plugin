@@ -2,7 +2,7 @@
 
 Agent skill for building UIs with [Snaz](https://snaz.dev). Works with Claude Code, Codex, Gemini CLI, Copilot, Lovable, Bolt and other tools that support skills.
 
-It gives your AI tool 468 React components, 12 themes, app layouts and a review step, so you don't have to describe every detail of the design.
+It gives your AI tool 468 React components, 12 themes, app layouts and a review step, so you don't have to describe every detail of the design. Every app is dealt its own first screens and its own mix of component shapes, and a project that already has a look keeps it.
 
 ## Install
 
@@ -34,14 +34,14 @@ Describe what you want to build:
 
 ## What it runs
 
-The skill runs `npx snaz-ui@0.1.1` from npm, always this exact version. The CLI reads and writes files in your project and asks before it installs packages. There are no hooks, no MCP server and no background processes.
+The skill runs `npx snaz-ui@0.1.2` from npm, always this exact version. The CLI reads and writes files in your project and asks before it installs packages. There are no hooks, no MCP server and no background processes.
 
 ## Privacy
 
 - Nothing about you, your chat or your project is sent by default.
 - The preview link keeps your text after the `#`, so it stays in the browser and never reaches our server. Only the type of app (for example `barbershop`) can be part of the URL.
-- Usage notes are opt-in: `npx snaz-ui@0.1.1 learn` prints the exact note, `learn on` turns it on, `learn off` turns it off. Notes contain the components, options, screen types and style you picked, never names, text, code or prices.
-- `npx snaz-ui@0.1.1 tell "..."` sends one message that you wrote yourself, after you confirm it.
+- Usage notes are opt-in: `npx snaz-ui@0.1.2 learn` prints the exact note, `learn on` turns it on, `learn off` turns it off. Notes contain the components, options, screen types and style you picked, never names, text, code or prices.
+- `npx snaz-ui@0.1.2 tell "..."` sends one message that you wrote yourself, after you confirm it.
 - Pro components are fetched from our server. That request contains the component name and your license key.
 
 ## Changelog

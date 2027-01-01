@@ -144,6 +144,7 @@ Avoid: Birthdays. Use a date wheel. Choosing between a handful of free days. Sho
 - `onOpenChange?`: `(open: boolean) => void`
 - `start?`: `React.ReactNode`
 - `end?`: `React.ReactNode`
+- `outline?`: `'plain' \| 'line' \| 'marks' \| 'edge' \| 'pill' \| 'leaf' \| 'frame'`
 - `size?`: `'sm' \| 'md' \| 'lg'`
 - `clearable?`: `boolean`
 
@@ -356,6 +357,7 @@ Avoid: A time of day. Use the time picker.
 - `max?`: `number`, default `units === 'ms' ? 3599 : 86399`
 - `start?`: `React.ReactNode`
 - `end?`: `React.ReactNode`
+- `outline?`: `'plain' \| 'line' \| 'marks' \| 'edge' \| 'pill' \| 'leaf' \| 'frame'`
 - `size?`: `'sm' \| 'md' \| 'lg'`
 - `clearable?`: `boolean`
 
@@ -417,6 +419,7 @@ Avoid: A single day. Use a date picker. Weeks that start on Sunday. These start 
 - `onOpenChange?`: `(open: boolean) => void`
 - `start?`: `React.ReactNode`
 - `end?`: `React.ReactNode`
+- `outline?`: `'plain' \| 'line' \| 'marks' \| 'edge' \| 'pill' \| 'leaf' \| 'frame'`
 - `size?`: `'sm' \| 'md' \| 'lg'`
 - `clearable?`: `boolean`
 - `words?`: `Partial<typeof WORDS>`
@@ -655,6 +658,7 @@ Avoid: Lengths such as "45 minutes". Use the duration picker.
 - `locale?`: `string`
 - `start?`: `React.ReactNode`
 - `end?`: `React.ReactNode`
+- `outline?`: `'plain' \| 'line' \| 'marks' \| 'edge' \| 'pill' \| 'leaf' \| 'frame'`
 - `size?`: `'sm' \| 'md' \| 'lg'`
 - `clearable?`: `boolean`
 

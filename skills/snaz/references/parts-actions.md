@@ -17,12 +17,14 @@ Avoid: Two solid buttons side by side. Going to another page. Use a link.
 - `shape?`: `'default' \| 'pill' \| 'circle'`, default `'default'`
 - `iconStart?`: `React.ReactNode`
 - `iconEnd?`: `React.ReactNode`
+- `outline?`: `'plain' \| 'leaf' \| 'key' \| 'hang' \| 'line' \| 'ring' \| 'tab'`. Its outline: a `leaf`, a `key` with a front edge, `hang`ing from the line above, a word on a `line`, a double `ring`, or a `tab`. Left out, it is what the app says with `forms`.
 - `feedback?`: `'tick' \| 'light' \| 'medium' \| 'heavy' \| 'success' \| 'warning' \| 'error' \| false`, default `'light'`. The tap you feel on a phone. `false` turns it off.
 
 **IconButton** A button with only an icon. The label is required because nobody can hear an icon.
 - `done?`: `boolean \| string`. It worked: a tick stands in place of the words, for as long as this is set. Pass the words that say what happened, like "Saved", and people who cannot see the tick hear them.
 - `tone?`: `'accent' \| 'neutral' \| 'good' \| 'warn' \| 'bad' \| 'info'`. What it means. `bad` for things that destroy.
 - `variant?`: `'solid' \| 'soft' \| 'plate' \| 'ghost' \| 'link' \| 'default' \| 'secondary' \| 'outline' \| 'destructive'`, default `'ghost'`. How loud it is. One `solid` per view. shadcn names (`default`, `secondary`, `destructive`, `outline`, `link`) work too.
+- `outline?`: `'plain' \| 'leaf' \| 'key' \| 'hang' \| 'line' \| 'ring' \| 'tab'`. Its outline: a `leaf`, a `key` with a front edge, `hang`ing from the line above, a word on a `line`, a double `ring`, or a `tab`. Left out, it is what the app says with `forms`.
 - `loading?`: `boolean`. Shows a spinner in place, keeps the width, and blocks a second press.
 - `block?`: `boolean`. Full width. The usual choice for the main action on a phone.
 - `shape?`: `'default' \| 'pill' \| 'circle'`
@@ -89,6 +91,7 @@ Avoid: Saying "Copied" yourself. The part waits for the browser to confirm. Copy
 - `onRefused?`: `(text: string \| null) => void`
 - `tone?`: `'accent' \| 'neutral' \| 'good' \| 'warn' \| 'bad' \| 'info'`. What it means. `bad` for things that destroy.
 - `variant?`: `'solid' \| 'soft' \| 'plate' \| 'ghost' \| 'link' \| 'default' \| 'secondary' \| 'outline' \| 'destructive'`. How loud it is. One `solid` per view. shadcn names (`default`, `secondary`, `destructive`, `outline`, `link`) work too.
+- `outline?`: `'plain' \| 'leaf' \| 'key' \| 'hang' \| 'line' \| 'ring' \| 'tab'`. Its outline: a `leaf`, a `key` with a front edge, `hang`ing from the line above, a word on a `line`, a double `ring`, or a `tab`. Left out, it is what the app says with `forms`.
 - `size?`: `'xs' \| 'sm' \| 'md' \| 'lg' \| 'xl' \| 'icon' \| 'icon-sm' \| 'icon-lg' \| 'default'`
 - `block?`: `boolean`. Full width. The usual choice for the main action on a phone.
 - `shape?`: `'default' \| 'pill' \| 'circle'`
@@ -125,8 +128,8 @@ export function PayByTransfer() {
 
 A button you press and hold until it fills. Letting go early does nothing. You see what holding does: a cut travels, ink gets darker, lacquer rises, grass grows, lamps come on. Let go and it goes back the same way. On a phone: Ticks get stronger as it fills, so you can feel how close you are.
 
-Do: Deleting, stopping, or anything you would otherwise ask "Are you sure?" about. Say "Hold to" in the label.
-Avoid: Things people do often. More than two seconds.
+Do: Deleting, stopping, or anything you would otherwise ask "Are you sure?" about. Say "Hold to" in the label. With `strong` and half a second it can be the one act of an app. Then a plain button beside it does the same.
+Avoid: Small things people do all day. More than two seconds.
 
 **HoldToConfirm** Fills while you hold it and drains when you let go. Release early and nothing happens.
 - `onConfirm`: `() => Promise<unknown> \| void`. Runs when the hold is complete. Return a promise and it says "done" only once that has worked.
@@ -135,6 +138,7 @@ Avoid: Things people do often. More than two seconds.
 - `size?`: `'md' \| 'lg' \| 'xl'`, default `'md'`
 - `icon?`: `React.ReactNode`
 - `block?`: `boolean`
+- `strong?`: `boolean`. Full colour from the start, for the one thing people came to do. Without it the button is pale, as for something that should not happen by accident.
 - `shape?`: `'bar' \| 'ring'`, default `'bar'`. `ring` is a round button with the progress around it. Children become its label below.
 - `hint?`: `string`, default `'Keep holding'`. Said when someone lets go too soon.
 - `doneLabel?`: `string`, default `'Done'`

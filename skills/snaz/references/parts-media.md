@@ -48,6 +48,7 @@ Avoid: Moving by itself. Hiding things people need to compare.
 - `done?`: `boolean \| string`. It worked: a tick stands in place of the words, for as long as this is set. Pass the words that say what happened, like "Saved", and people who cannot see the tick hear them.
 - `tone?`: `'accent' \| 'neutral' \| 'good' \| 'warn' \| 'bad' \| 'info'`. What it means. `bad` for things that destroy.
 - `variant?`: `'solid' \| 'soft' \| 'plate' \| 'ghost' \| 'link' \| 'default' \| 'secondary' \| 'outline' \| 'destructive'`. How loud it is. One `solid` per view. shadcn names (`default`, `secondary`, `destructive`, `outline`, `link`) work too.
+- `outline?`: `'plain' \| 'leaf' \| 'key' \| 'hang' \| 'line' \| 'ring' \| 'tab'`. Its outline: a `leaf`, a `key` with a front edge, `hang`ing from the line above, a word on a `line`, a double `ring`, or a `tab`. Left out, it is what the app says with `forms`.
 - `size?`: `'xs' \| 'sm' \| 'md' \| 'lg' \| 'xl'`
 - `loading?`: `boolean`. Shows a spinner in place, keeps the width, and blocks a second press.
 - `block?`: `boolean`. Full width. The usual choice for the main action on a phone.
@@ -59,6 +60,7 @@ Avoid: Moving by itself. Hiding things people need to compare.
 - `done?`: `boolean \| string`. It worked: a tick stands in place of the words, for as long as this is set. Pass the words that say what happened, like "Saved", and people who cannot see the tick hear them.
 - `tone?`: `'accent' \| 'neutral' \| 'good' \| 'warn' \| 'bad' \| 'info'`. What it means. `bad` for things that destroy.
 - `variant?`: `'solid' \| 'soft' \| 'plate' \| 'ghost' \| 'link' \| 'default' \| 'secondary' \| 'outline' \| 'destructive'`. How loud it is. One `solid` per view. shadcn names (`default`, `secondary`, `destructive`, `outline`, `link`) work too.
+- `outline?`: `'plain' \| 'leaf' \| 'key' \| 'hang' \| 'line' \| 'ring' \| 'tab'`. Its outline: a `leaf`, a `key` with a front edge, `hang`ing from the line above, a word on a `line`, a double `ring`, or a `tab`. Left out, it is what the app says with `forms`.
 - `size?`: `'xs' \| 'sm' \| 'md' \| 'lg' \| 'xl'`
 - `loading?`: `boolean`. Shows a spinner in place, keeps the width, and blocks a second press.
 - `block?`: `boolean`. Full width. The usual choice for the main action on a phone.
@@ -311,7 +313,7 @@ Avoid: A new shape for every picture on a page.
 **PhotoShape** A picture cut to a shape.
 - `src`: `string`
 - `alt`: `string`
-- `shape?`: `'steps' \| 'drop' \| 'half' \| 'bite' \| 'arch' \| 'sweep' \| 'wave' \| 'leaf' \| 'scallop' \| 'ticket'`, default `'arch'`
+- `shape?`: `'leaf' \| 'steps' \| 'ticket' \| 'drop' \| 'half' \| 'bite' \| 'arch' \| 'sweep' \| 'wave' \| 'scallop'`, default `'arch'`
 - `ratio?`: `number`, default `4 / 5`. Width divided by height.
 - `focus?`: `string`, default `'50% 50%'`
 - `corner?`: `number`, default `24`

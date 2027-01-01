@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "snaz",
-  "version": "0.1.1",
-  "description": "Build web and mobile apps with Snaz: 468 React components, 12 themes and app layouts for AI coding tools.",
+  "version": "0.1.2",
+  "description": "Build web and mobile apps with Snaz: 468 React components that take the look of your app, and a design of its own for every new one.",
   "license": "SEE LICENSE IN LICENSE",
   "homepage": "https://github.com/snaz-ui/plugin"
 }

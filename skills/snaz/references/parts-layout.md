@@ -36,12 +36,13 @@ export function Questions() {
 
 Holds one thing and what you can do with it. On a phone: Same shape, full width. Stacks keep the small gap between pieces.
 
-Do: One subject per card. Use `CardStack` when cards belong together.
+Do: One subject per card. Use `CardStack` when cards belong together. One outline for the whole app: `forms={{ card: 'ticket' }}` on the provider.
 Avoid: Cards inside cards.
 
 **Card**
 - `pad?`: `'none' \| 'sm' \| 'md' \| 'lg'`, default `'md'`
 - `interactive?`: `boolean`
+- `outline?`: `'plain' \| 'tab' \| 'ticket' \| 'stack' \| 'open' \| 'fold' \| 'marks' \| 'slip' \| 'hung'`
 
 **CardStack** Cards cut from one block, with the finish's gap between them.
 - `axis?`: `'x' \| 'y'`, default `'y'`

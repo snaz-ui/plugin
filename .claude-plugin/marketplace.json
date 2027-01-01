@@ -1,6 +1,6 @@
 {
   "name": "snaz",
-  "description": "Build web and mobile apps with Snaz: 468 React components, 12 themes and app layouts for AI coding tools.",
+  "description": "Build web and mobile apps with Snaz: 468 React components that take the look of your app, and a design of its own for every new one.",
   "owner": {
     "name": "Snaz"
   },
@@ -8,7 +8,7 @@
     {
       "name": "snaz",
       "source": "./",
-      "description": "Build web and mobile apps with Snaz: 468 React components, 12 themes and app layouts for AI coding tools."
+      "description": "Build web and mobile apps with Snaz: 468 React components that take the look of your app, and a design of its own for every new one."
     }
   ]
 }

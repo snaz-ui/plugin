@@ -397,6 +397,7 @@ Avoid: Fewer than two pages. Endless scrolling when there is something in the fo
 - `ref?`: `React.Ref<HTMLElement>`
 - `done?`: `boolean \| string`. It worked: a tick stands in place of the words, for as long as this is set. Pass the words that say what happened, like "Saved", and people who cannot see the tick hear them.
 - `tone?`: `'accent' \| 'neutral' \| 'good' \| 'warn' \| 'bad' \| 'info'`. What it means. `bad` for things that destroy.
+- `outline?`: `'plain' \| 'leaf' \| 'key' \| 'hang' \| 'line' \| 'ring' \| 'tab'`. Its outline: a `leaf`, a `key` with a front edge, `hang`ing from the line above, a word on a `line`, a double `ring`, or a `tab`. Left out, it is what the app says with `forms`.
 - `size?`: `'xs' \| 'sm' \| 'md' \| 'lg' \| 'xl' \| 'icon' \| 'icon-sm' \| 'icon-lg' \| 'default'`
 - `loading?`: `boolean`. Shows a spinner in place, keeps the width, and blocks a second press.
 - `block?`: `boolean`. Full width. The usual choice for the main action on a phone.
@@ -421,6 +422,7 @@ Avoid: Fewer than two pages. Endless scrolling when there is something in the fo
 - `ref?`: `React.Ref<HTMLElement>`
 - `done?`: `boolean \| string`. It worked: a tick stands in place of the words, for as long as this is set. Pass the words that say what happened, like "Saved", and people who cannot see the tick hear them.
 - `tone?`: `'accent' \| 'neutral' \| 'good' \| 'warn' \| 'bad' \| 'info'`. What it means. `bad` for things that destroy.
+- `outline?`: `'plain' \| 'leaf' \| 'key' \| 'hang' \| 'line' \| 'ring' \| 'tab'`. Its outline: a `leaf`, a `key` with a front edge, `hang`ing from the line above, a word on a `line`, a double `ring`, or a `tab`. Left out, it is what the app says with `forms`.
 - `size?`: `'xs' \| 'sm' \| 'md' \| 'lg' \| 'xl' \| 'icon' \| 'icon-sm' \| 'icon-lg' \| 'default'`
 - `loading?`: `boolean`. Shows a spinner in place, keeps the width, and blocks a second press.
 - `block?`: `boolean`. Full width. The usual choice for the main action on a phone.
@@ -438,6 +440,7 @@ Avoid: Fewer than two pages. Endless scrolling when there is something in the fo
 - `ref?`: `React.Ref<HTMLElement>`
 - `done?`: `boolean \| string`. It worked: a tick stands in place of the words, for as long as this is set. Pass the words that say what happened, like "Saved", and people who cannot see the tick hear them.
 - `tone?`: `'accent' \| 'neutral' \| 'good' \| 'warn' \| 'bad' \| 'info'`. What it means. `bad` for things that destroy.
+- `outline?`: `'plain' \| 'leaf' \| 'key' \| 'hang' \| 'line' \| 'ring' \| 'tab'`. Its outline: a `leaf`, a `key` with a front edge, `hang`ing from the line above, a word on a `line`, a double `ring`, or a `tab`. Left out, it is what the app says with `forms`.
 - `size?`: `'xs' \| 'sm' \| 'md' \| 'lg' \| 'xl' \| 'icon' \| 'icon-sm' \| 'icon-lg' \| 'default'`
 - `loading?`: `boolean`. Shows a spinner in place, keeps the width, and blocks a second press.
 - `block?`: `boolean`. Full width. The usual choice for the main action on a phone.
@@ -560,6 +563,7 @@ Avoid: Websites. Use Navbar. Phone apps with up to five places. Use Tab bar. Row
 - `done?`: `boolean \| string`. It worked: a tick stands in place of the words, for as long as this is set. Pass the words that say what happened, like "Saved", and people who cannot see the tick hear them.
 - `tone?`: `'accent' \| 'neutral' \| 'good' \| 'warn' \| 'bad' \| 'info'`. What it means. `bad` for things that destroy.
 - `variant?`: `'solid' \| 'soft' \| 'plate' \| 'ghost' \| 'link' \| 'default' \| 'secondary' \| 'outline' \| 'destructive'`. How loud it is. One `solid` per view. shadcn names (`default`, `secondary`, `destructive`, `outline`, `link`) work too.
+- `outline?`: `'plain' \| 'leaf' \| 'key' \| 'hang' \| 'line' \| 'ring' \| 'tab'`. Its outline: a `leaf`, a `key` with a front edge, `hang`ing from the line above, a word on a `line`, a double `ring`, or a `tab`. Left out, it is what the app says with `forms`.
 - `loading?`: `boolean`. Shows a spinner in place, keeps the width, and blocks a second press.
 - `block?`: `boolean`. Full width. The usual choice for the main action on a phone.
 - `shape?`: `'default' \| 'pill' \| 'circle'`
@@ -572,6 +576,7 @@ Avoid: Websites. Use Navbar. Phone apps with up to five places. Use Tab bar. Row
 - `start?`: `React.ReactNode`
 - `end?`: `React.ReactNode`
 - `clearable?`: `boolean`
+- `outline?`: `'plain' \| 'line' \| 'marks' \| 'edge' \| 'pill' \| 'leaf' \| 'frame'`
 
 **SidebarMenuButton** One place to go: an icon, then words.
 - `isActive?`: `boolean`. This is the page people are on.
@@ -693,7 +698,7 @@ Avoid: More than five places. Things that are not places, like Delete. Hiding th
 **TabBarItem**
 - `value`: `string`
 - `label`: `string`
-- `icon`: `React.ReactNode`
+- `icon?`: `React.ReactNode`
 - `activeIcon?`: `React.ReactNode`
 - `badge?`: `number \| string \| boolean`. A number, or `true` for a dot.
 - `badgeTone?`: `'bad' \| 'accent' \| 'neutral'`
